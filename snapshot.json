@@ -1,5 +1,5 @@
 {
-  "status": "success",
+  "status": "partial",
   "version": "5.8",
   "source": "Bybit -> Gate.io -> OKX -> Bitget (automatic fallback with best-effort cooldown)",
   "providerPriority": [
@@ -8,1132 +8,23 @@
     "OKX",
     "BITGET"
   ],
-  "generatedAt": "2026-12-30T02:15:13.566Z",
-  "successfulCount": 8,
+  "generatedAt": "2026-12-30T02:20:15.112Z",
+  "successfulCount": 7,
   "totalCount": 8,
-  "errors": [],
+  "errors": [
+    {
+      "symbol": "FILUSDT",
+      "interval": "15m",
+      "error": "所有 K 線來源均失敗：[{\"source\":\"BYBIT\",\"status\":\"error\",\"error\":\"Bybit API error 10006: Too many visits. Exceeded the API Rate Limit.\",\"cooldownMs\":0},{\"source\":\"GATE\",\"status\":\"error\",\"error\":\"HTTP 429: {\\\"message\\\":\\\"Request Rate Limit Exceeded (003)\\\",\\\"label\\\":\\\"TOO_MANY_REQUESTS\\\"}\\n\",\"cooldownMs\":30000},{\"source\":\"OKX\",\"status\":\"error\",\"error\":\"HTTP 429: {\\\"msg\\\":\\\"Too Many Requests\\\",\\\"code\\\":\\\"50011\\\"}\",\"cooldownMs\":120000},{\"source\":\"BITGET\",\"status\":\"error\",\"error\":\"HTTP 403: {\\\"cloudflare\\\":\\\"block\\\"}\",\"cooldownMs\":21600000}]"
+    }
+  ],
   "markets": {
     "FILUSDT": {
       "15m": {
         "symbol": "FILUSDT",
         "interval": "15m",
-        "source": "BYBIT",
-        "fallbackAttempts": [
-          {
-            "source": "BYBIT",
-            "status": "success"
-          }
-        ],
-        "providerPriority": [
-          "BYBIT",
-          "GATE",
-          "OKX",
-          "BITGET"
-        ],
-        "latestPrice": 0.429,
-        "lastPrice": 0.429,
-        "priceSource": "BYBIT",
-        "tickerStatus": "success",
-        "tickerTimestamp": 1798596908765,
-        "tickerTimestampSource": "bybit_server_timestamp",
-        "tickerAgeSeconds": -1,
-        "tickerFreshnessStatus": "fresh",
-        "tickerFreshnessMeaning": "依交易所回傳時間戳計算；負延遲超過30秒視為時間戳異常。",
-        "latestCandle": {
-          "timestamp": 1798596900000,
-          "open": 0.4289,
-          "high": 0.429,
-          "low": 0.4288,
-          "close": 0.429,
-          "volume": 87.8,
-          "turnover": 37.65868,
-          "confirmed": false
-        },
-        "lastClosedCandle": {
-          "timestamp": 1798596000000,
-          "open": 0.4297,
-          "high": 0.43,
-          "low": 0.4286,
-          "close": 0.4289,
-          "volume": 61071.4,
-          "turnover": 26213.25228,
-          "confirmed": true
-        },
-        "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:08.459Z",
-        "retrievedAtMs": 1798596908459,
-        "completedAt": "2026-12-30T02:15:08.644Z",
-        "exchangeDataTimestamp": 1798596000000,
-        "analysis": {
-          "basis": "僅使用已收線K棒",
-          "latestClosedCandle": {
-            "timestamp": 1798596000000,
-            "open": 0.4297,
-            "high": 0.43,
-            "low": 0.4286,
-            "close": 0.4289,
-            "volume": 61071.4,
-            "turnover": 26213.25228,
-            "confirmed": true
-          },
-          "closedCandleCount": 99,
-          "trendSummary": {
-            "direction": "空頭",
-            "MA20": 0.43087,
-            "MA50": 0.43318799999999996,
-            "priceAboveMA20": false,
-            "priceAboveMA50": false
-          },
-          "indicators": {
-            "RSI14": 43.98321921255609,
-            "MACD": {
-              "DIF": -0.0003222666299741439,
-              "DEA": -0.0002983892794755122,
-              "histogram": -0.00004775470099726339,
-              "signal": "空方動能"
-            },
-            "volume": {
-              "lastClosedVolume": 61071.4,
-              "averagePrevious20": 96094.00499999999,
-              "ratio": 0.6355380858566568,
-              "abnormal": "正常"
-            },
-            "TDSetup": {
-              "buySetup": 3,
-              "sellSetup": 0,
-              "note": "簡化版TD Setup連續計數，不包含完整TD Countdown 13。"
-            },
-            "fibonacci": {
-              "method": "最近100根已收線K棒高低點區間",
-              "swingHigh": 0.4532,
-              "swingLow": 0.4222,
-              "range": 0.030999999999999972,
-              "retracement": {
-                "0.236": 0.445884,
-                "0.382": 0.44135800000000003,
-                "0.5": 0.4377,
-                "0.618": 0.434042,
-                "0.786": 0.428834
-              },
-              "extension": {
-                "1.272": 0.461632,
-                "1.618": 0.472358
-              },
-              "note": "滾動區間參考值，並非自動辨識的主要波段；需配合1H、4H及日線結構確認。"
-            }
-          }
-        },
-        "candles": [
-          {
-            "timestamp": 1798507800000,
-            "open": 0.4237,
-            "high": 0.4245,
-            "low": 0.4227,
-            "close": 0.4241,
-            "volume": 78774.4,
-            "turnover": 33364.66942,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798508700000,
-            "open": 0.4241,
-            "high": 0.4254,
-            "low": 0.4238,
-            "close": 0.4244,
-            "volume": 53193.9,
-            "turnover": 22585.05884,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798509600000,
-            "open": 0.4244,
-            "high": 0.4246,
-            "low": 0.4222,
-            "close": 0.4238,
-            "volume": 79278.1,
-            "turnover": 33579.51818,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798510500000,
-            "open": 0.4238,
-            "high": 0.4266,
-            "low": 0.4235,
-            "close": 0.4263,
-            "volume": 307457.7,
-            "turnover": 130669.04584,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798511400000,
-            "open": 0.4263,
-            "high": 0.4284,
-            "low": 0.4259,
-            "close": 0.4277,
-            "volume": 93821,
-            "turnover": 40098.53694,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798512300000,
-            "open": 0.4277,
-            "high": 0.4287,
-            "low": 0.4268,
-            "close": 0.4285,
-            "volume": 166904.8,
-            "turnover": 71407.89082,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798513200000,
-            "open": 0.4285,
-            "high": 0.4303,
-            "low": 0.4272,
-            "close": 0.4296,
-            "volume": 96099.3,
-            "turnover": 41195.41162,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798514100000,
-            "open": 0.4296,
-            "high": 0.431,
-            "low": 0.4289,
-            "close": 0.4301,
-            "volume": 74232.5,
-            "turnover": 31933.18978,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798515000000,
-            "open": 0.4301,
-            "high": 0.4353,
-            "low": 0.4301,
-            "close": 0.4343,
-            "volume": 160437,
-            "turnover": 69372.60739,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798515900000,
-            "open": 0.4343,
-            "high": 0.4353,
-            "low": 0.4326,
-            "close": 0.4337,
-            "volume": 100016.7,
-            "turnover": 43372.69547,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798516800000,
-            "open": 0.4337,
-            "high": 0.4342,
-            "low": 0.4314,
-            "close": 0.4317,
-            "volume": 147640.7,
-            "turnover": 63862.67753,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798517700000,
-            "open": 0.4317,
-            "high": 0.4326,
-            "low": 0.4316,
-            "close": 0.432,
-            "volume": 81435.1,
-            "turnover": 35198.48826,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798518600000,
-            "open": 0.432,
-            "high": 0.4343,
-            "low": 0.432,
-            "close": 0.4327,
-            "volume": 54264.1,
-            "turnover": 23525.13796,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798519500000,
-            "open": 0.4327,
-            "high": 0.4335,
-            "low": 0.4309,
-            "close": 0.4312,
-            "volume": 45035.2,
-            "turnover": 19447.41181,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798520400000,
-            "open": 0.4312,
-            "high": 0.4315,
-            "low": 0.4293,
-            "close": 0.4305,
-            "volume": 63691.4,
-            "turnover": 27417.62284,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798521300000,
-            "open": 0.4305,
-            "high": 0.4313,
-            "low": 0.4297,
-            "close": 0.4311,
-            "volume": 50096.1,
-            "turnover": 21569.51663,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798522200000,
-            "open": 0.4311,
-            "high": 0.4319,
-            "low": 0.4296,
-            "close": 0.4301,
-            "volume": 60806.3,
-            "turnover": 26224.15431,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798523100000,
-            "open": 0.4301,
-            "high": 0.4316,
-            "low": 0.4296,
-            "close": 0.4304,
-            "volume": 73862.3,
-            "turnover": 31812.53476,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798524000000,
-            "open": 0.4304,
-            "high": 0.4315,
-            "low": 0.4301,
-            "close": 0.4303,
-            "volume": 75292.7,
-            "turnover": 32451.21784,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798524900000,
-            "open": 0.4303,
-            "high": 0.4304,
-            "low": 0.4289,
-            "close": 0.4303,
-            "volume": 44301.4,
-            "turnover": 19028.49413,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798525800000,
-            "open": 0.4303,
-            "high": 0.4316,
-            "low": 0.4302,
-            "close": 0.4308,
-            "volume": 112009.6,
-            "turnover": 48286.10247,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798526700000,
-            "open": 0.4308,
-            "high": 0.4314,
-            "low": 0.4305,
-            "close": 0.4312,
-            "volume": 20842.5,
-            "turnover": 8982.54958,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798527600000,
-            "open": 0.4312,
-            "high": 0.4322,
-            "low": 0.4295,
-            "close": 0.4318,
-            "volume": 46143.6,
-            "turnover": 19907.40037,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798528500000,
-            "open": 0.4318,
-            "high": 0.4318,
-            "low": 0.4308,
-            "close": 0.4311,
-            "volume": 37097.4,
-            "turnover": 16007.90231,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798529400000,
-            "open": 0.4311,
-            "high": 0.4326,
-            "low": 0.4283,
-            "close": 0.4286,
-            "volume": 144448.4,
-            "turnover": 62262.64367,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798530300000,
-            "open": 0.4286,
-            "high": 0.4299,
-            "low": 0.427,
-            "close": 0.4289,
-            "volume": 72774,
-            "turnover": 31197.82328,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798531200000,
-            "open": 0.4289,
-            "high": 0.4308,
-            "low": 0.4273,
-            "close": 0.4298,
-            "volume": 109108.4,
-            "turnover": 46779.70554,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798532100000,
-            "open": 0.4298,
-            "high": 0.4303,
-            "low": 0.4289,
-            "close": 0.4301,
-            "volume": 47122.5,
-            "turnover": 20246.3344,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798533000000,
-            "open": 0.4301,
-            "high": 0.4349,
-            "low": 0.43,
-            "close": 0.4347,
-            "volume": 82528.2,
-            "turnover": 35747.92663,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798533900000,
-            "open": 0.4347,
-            "high": 0.4349,
-            "low": 0.4318,
-            "close": 0.4323,
-            "volume": 155019.4,
-            "turnover": 67227.86381,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798534800000,
-            "open": 0.4323,
-            "high": 0.4335,
-            "low": 0.4316,
-            "close": 0.4325,
-            "volume": 110221.8,
-            "turnover": 47694.47308,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798535700000,
-            "open": 0.4325,
-            "high": 0.4344,
-            "low": 0.4319,
-            "close": 0.4341,
-            "volume": 61636,
-            "turnover": 26682.78085,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798536600000,
-            "open": 0.4341,
-            "high": 0.4344,
-            "low": 0.432,
-            "close": 0.4326,
-            "volume": 48196.4,
-            "turnover": 20892.73277,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798537500000,
-            "open": 0.4326,
-            "high": 0.4342,
-            "low": 0.4325,
-            "close": 0.433,
-            "volume": 66392.1,
-            "turnover": 28784.45757,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798538400000,
-            "open": 0.433,
-            "high": 0.4356,
-            "low": 0.4323,
-            "close": 0.4352,
-            "volume": 144026.7,
-            "turnover": 62505.77804,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798539300000,
-            "open": 0.4352,
-            "high": 0.4363,
-            "low": 0.434,
-            "close": 0.4341,
-            "volume": 108203.8,
-            "turnover": 47061.901,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798540200000,
-            "open": 0.4341,
-            "high": 0.4352,
-            "low": 0.4305,
-            "close": 0.4318,
-            "volume": 516271.5,
-            "turnover": 223069.63901,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798541100000,
-            "open": 0.4318,
-            "high": 0.4329,
-            "low": 0.4306,
-            "close": 0.4317,
-            "volume": 93176.2,
-            "turnover": 40221.50397,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798542000000,
-            "open": 0.4317,
-            "high": 0.4329,
-            "low": 0.4309,
-            "close": 0.4317,
-            "volume": 142548.8,
-            "turnover": 61557.81066,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798542900000,
-            "open": 0.4317,
-            "high": 0.4366,
-            "low": 0.4312,
-            "close": 0.4351,
-            "volume": 270326.9,
-            "turnover": 117464.42656,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798543800000,
-            "open": 0.4351,
-            "high": 0.4382,
-            "low": 0.4345,
-            "close": 0.4374,
-            "volume": 248530.8,
-            "turnover": 108437.02224,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798544700000,
-            "open": 0.4374,
-            "high": 0.4374,
-            "low": 0.4345,
-            "close": 0.4352,
-            "volume": 99211.8,
-            "turnover": 43233.7771,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798545600000,
-            "open": 0.4352,
-            "high": 0.4368,
-            "low": 0.4349,
-            "close": 0.4358,
-            "volume": 157835.5,
-            "turnover": 68754.60567,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798546500000,
-            "open": 0.4358,
-            "high": 0.4376,
-            "low": 0.4338,
-            "close": 0.4374,
-            "volume": 205357.8,
-            "turnover": 89504.44299,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798547400000,
-            "open": 0.4374,
-            "high": 0.4409,
-            "low": 0.4365,
-            "close": 0.437,
-            "volume": 356115.8,
-            "turnover": 156239.52923,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798548300000,
-            "open": 0.437,
-            "high": 0.4388,
-            "low": 0.4369,
-            "close": 0.4384,
-            "volume": 182183.3,
-            "turnover": 79732.70259,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798549200000,
-            "open": 0.4384,
-            "high": 0.4391,
-            "low": 0.4367,
-            "close": 0.4388,
-            "volume": 209965.7,
-            "turnover": 91939.22417,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798550100000,
-            "open": 0.4388,
-            "high": 0.4394,
-            "low": 0.4357,
-            "close": 0.4364,
-            "volume": 205619,
-            "turnover": 89949.00178,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798551000000,
-            "open": 0.4364,
-            "high": 0.4374,
-            "low": 0.4352,
-            "close": 0.4362,
-            "volume": 233232.2,
-            "turnover": 101764.75672,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798551900000,
-            "open": 0.4362,
-            "high": 0.4368,
-            "low": 0.4349,
-            "close": 0.4357,
-            "volume": 155762.1,
-            "turnover": 67903.1282,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798552800000,
-            "open": 0.4357,
-            "high": 0.4395,
-            "low": 0.4353,
-            "close": 0.4394,
-            "volume": 131695.4,
-            "turnover": 57609.6299,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798553700000,
-            "open": 0.4394,
-            "high": 0.4421,
-            "low": 0.4384,
-            "close": 0.442,
-            "volume": 321248.9,
-            "turnover": 141379.73991,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798554600000,
-            "open": 0.442,
-            "high": 0.4519,
-            "low": 0.4415,
-            "close": 0.4494,
-            "volume": 788322.4,
-            "turnover": 353132.31632,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798555500000,
-            "open": 0.4494,
-            "high": 0.4532,
-            "low": 0.4456,
-            "close": 0.4458,
-            "volume": 567110.7,
-            "turnover": 255061.22519,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798556400000,
-            "open": 0.4458,
-            "high": 0.4466,
-            "low": 0.4426,
-            "close": 0.4426,
-            "volume": 451377.6,
-            "turnover": 200818.68737,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798557300000,
-            "open": 0.4426,
-            "high": 0.4462,
-            "low": 0.4401,
-            "close": 0.4424,
-            "volume": 644492.2,
-            "turnover": 285220.39822,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798558200000,
-            "open": 0.4424,
-            "high": 0.4441,
-            "low": 0.4388,
-            "close": 0.4389,
-            "volume": 284538.5,
-            "turnover": 125785.25403,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798559100000,
-            "open": 0.4389,
-            "high": 0.4392,
-            "low": 0.4358,
-            "close": 0.4372,
-            "volume": 473236.9,
-            "turnover": 206947.38586,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798560000000,
-            "open": 0.4372,
-            "high": 0.4381,
-            "low": 0.4339,
-            "close": 0.4346,
-            "volume": 286526.4,
-            "turnover": 124870.37874,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798560900000,
-            "open": 0.4346,
-            "high": 0.4407,
-            "low": 0.4346,
-            "close": 0.4373,
-            "volume": 507263.6,
-            "turnover": 222446.16737,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798561800000,
-            "open": 0.4373,
-            "high": 0.4378,
-            "low": 0.4352,
-            "close": 0.4364,
-            "volume": 192678.5,
-            "turnover": 84071.04732,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798562700000,
-            "open": 0.4364,
-            "high": 0.4374,
-            "low": 0.4346,
-            "close": 0.4346,
-            "volume": 181764.9,
-            "turnover": 79307.50633,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798563600000,
-            "open": 0.4346,
-            "high": 0.4352,
-            "low": 0.4305,
-            "close": 0.4317,
-            "volume": 266934.9,
-            "turnover": 115445.68165,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798564500000,
-            "open": 0.4317,
-            "high": 0.4382,
-            "low": 0.4316,
-            "close": 0.4367,
-            "volume": 264773.3,
-            "turnover": 115173.41433,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798565400000,
-            "open": 0.4367,
-            "high": 0.4368,
-            "low": 0.4337,
-            "close": 0.4348,
-            "volume": 201054.6,
-            "turnover": 87556.6493,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798566300000,
-            "open": 0.4348,
-            "high": 0.4386,
-            "low": 0.4336,
-            "close": 0.4364,
-            "volume": 182725.8,
-            "turnover": 79740.06922,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798567200000,
-            "open": 0.4364,
-            "high": 0.4368,
-            "low": 0.4328,
-            "close": 0.4332,
-            "volume": 281791.3,
-            "turnover": 122523.88262,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798568100000,
-            "open": 0.4332,
-            "high": 0.4343,
-            "low": 0.4311,
-            "close": 0.433,
-            "volume": 133708.3,
-            "turnover": 57912.61525,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798569000000,
-            "open": 0.433,
-            "high": 0.4334,
-            "low": 0.4294,
-            "close": 0.4299,
-            "volume": 194712.1,
-            "turnover": 84142.13805,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798569900000,
-            "open": 0.4299,
-            "high": 0.4322,
-            "low": 0.4298,
-            "close": 0.4318,
-            "volume": 171832,
-            "turnover": 74147.90314,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798570800000,
-            "open": 0.4318,
-            "high": 0.432,
-            "low": 0.4301,
-            "close": 0.4307,
-            "volume": 94697.4,
-            "turnover": 40824.37574,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798571700000,
-            "open": 0.4307,
-            "high": 0.4307,
-            "low": 0.425,
-            "close": 0.4266,
-            "volume": 287789.1,
-            "turnover": 122873.26851,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798572600000,
-            "open": 0.4266,
-            "high": 0.4271,
-            "low": 0.4257,
-            "close": 0.4262,
-            "volume": 68162,
-            "turnover": 29059.59162,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798573500000,
-            "open": 0.4262,
-            "high": 0.4284,
-            "low": 0.4262,
-            "close": 0.428,
-            "volume": 168877.5,
-            "turnover": 72183.19582,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798574400000,
-            "open": 0.428,
-            "high": 0.432,
-            "low": 0.4276,
-            "close": 0.4319,
-            "volume": 190215.4,
-            "turnover": 81917.50923,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798575300000,
-            "open": 0.4319,
-            "high": 0.4326,
-            "low": 0.4301,
-            "close": 0.4301,
-            "volume": 144634.9,
-            "turnover": 62390.50145,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798576200000,
-            "open": 0.4301,
-            "high": 0.4301,
-            "low": 0.4269,
-            "close": 0.4276,
-            "volume": 167500.6,
-            "turnover": 71783.83324,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798577100000,
-            "open": 0.4276,
-            "high": 0.428,
-            "low": 0.4265,
-            "close": 0.4273,
-            "volume": 87483,
-            "turnover": 37391.25416,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798578000000,
-            "open": 0.4273,
-            "high": 0.4307,
-            "low": 0.4269,
-            "close": 0.4298,
-            "volume": 53494.2,
-            "turnover": 22954.09753,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798578900000,
-            "open": 0.4298,
-            "high": 0.4304,
-            "low": 0.4279,
-            "close": 0.4289,
-            "volume": 43544.2,
-            "turnover": 18681.51515,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798579800000,
-            "open": 0.4289,
-            "high": 0.4303,
-            "low": 0.4285,
-            "close": 0.4297,
-            "volume": 66714.7,
-            "turnover": 28646.33089,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798580700000,
-            "open": 0.4297,
-            "high": 0.4299,
-            "low": 0.4278,
-            "close": 0.4291,
-            "volume": 55435.8,
-            "turnover": 23789.68716,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798581600000,
-            "open": 0.4291,
-            "high": 0.4293,
-            "low": 0.4268,
-            "close": 0.429,
-            "volume": 119544.6,
-            "turnover": 51220.84211,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798582500000,
-            "open": 0.429,
-            "high": 0.4325,
-            "low": 0.429,
-            "close": 0.4314,
-            "volume": 61685.2,
-            "turnover": 26604.9273,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798583400000,
-            "open": 0.4314,
-            "high": 0.4317,
-            "low": 0.4298,
-            "close": 0.4302,
-            "volume": 44773.8,
-            "turnover": 19287.03298,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798584300000,
-            "open": 0.4302,
-            "high": 0.4317,
-            "low": 0.4294,
-            "close": 0.4317,
-            "volume": 57821.8,
-            "turnover": 24881.61761,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798585200000,
-            "open": 0.4317,
-            "high": 0.4341,
-            "low": 0.4313,
-            "close": 0.4335,
-            "volume": 133478,
-            "turnover": 57832.75004,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798586100000,
-            "open": 0.4335,
-            "high": 0.434,
-            "low": 0.4316,
-            "close": 0.4325,
-            "volume": 109385.4,
-            "turnover": 47362.03325,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798587000000,
-            "open": 0.4325,
-            "high": 0.4332,
-            "low": 0.4303,
-            "close": 0.4304,
-            "volume": 88067.4,
-            "turnover": 38014.93239,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798587900000,
-            "open": 0.4304,
-            "high": 0.431,
-            "low": 0.43,
-            "close": 0.4304,
-            "volume": 77433.3,
-            "turnover": 33341.16542,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798588800000,
-            "open": 0.4304,
-            "high": 0.4328,
-            "low": 0.4292,
-            "close": 0.4293,
-            "volume": 122318.2,
-            "turnover": 52708.56583,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798589700000,
-            "open": 0.4293,
-            "high": 0.4328,
-            "low": 0.4293,
-            "close": 0.4317,
-            "volume": 135836.4,
-            "turnover": 58596.00562,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798590600000,
-            "open": 0.4317,
-            "high": 0.4338,
-            "low": 0.4317,
-            "close": 0.4331,
-            "volume": 177832,
-            "turnover": 77008.55379,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798591500000,
-            "open": 0.4331,
-            "high": 0.4336,
-            "low": 0.4315,
-            "close": 0.4315,
-            "volume": 106053.3,
-            "turnover": 45865.77789,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798592400000,
-            "open": 0.4315,
-            "high": 0.4322,
-            "low": 0.4292,
-            "close": 0.4317,
-            "volume": 133012.5,
-            "turnover": 57318.5476,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798593300000,
-            "open": 0.4317,
-            "high": 0.4336,
-            "low": 0.4317,
-            "close": 0.4334,
-            "volume": 98424.2,
-            "turnover": 42594.52893,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798594200000,
-            "open": 0.4334,
-            "high": 0.4336,
-            "low": 0.4312,
-            "close": 0.4313,
-            "volume": 152139.7,
-            "turnover": 65690.11698,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798595100000,
-            "open": 0.4313,
-            "high": 0.4313,
-            "low": 0.4296,
-            "close": 0.4297,
-            "volume": 84885.4,
-            "turnover": 36526.20919,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798596000000,
-            "open": 0.4297,
-            "high": 0.43,
-            "low": 0.4286,
-            "close": 0.4289,
-            "volume": 61071.4,
-            "turnover": 26213.25228,
-            "confirmed": true
-          },
-          {
-            "timestamp": 1798596900000,
-            "open": 0.4289,
-            "high": 0.429,
-            "low": 0.4288,
-            "close": 0.429,
-            "volume": 87.8,
-            "turnover": 37.65868,
-            "confirmed": false
-          }
-        ],
-        "cache": "miss",
-        "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 8,
-        "freshnessLimitSeconds": 1200,
-        "apiFetchStatus": "fresh",
-        "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 8,
-        "marketDataTimestampSource": "last_closed_candle_end",
-        "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
+        "status": "error",
+        "error": "所有 K 線來源均失敗：[{\"source\":\"BYBIT\",\"status\":\"error\",\"error\":\"Bybit API error 10006: Too many visits. Exceeded the API Rate Limit.\",\"cooldownMs\":0},{\"source\":\"GATE\",\"status\":\"error\",\"error\":\"HTTP 429: {\\\"message\\\":\\\"Request Rate Limit Exceeded (003)\\\",\\\"label\\\":\\\"TOO_MANY_REQUESTS\\\"}\\n\",\"cooldownMs\":30000},{\"source\":\"OKX\",\"status\":\"error\",\"error\":\"HTTP 429: {\\\"msg\\\":\\\"Too Many Requests\\\",\\\"code\\\":\\\"50011\\\"}\",\"cooldownMs\":120000},{\"source\":\"BITGET\",\"status\":\"error\",\"error\":\"HTTP 403: {\\\"cloudflare\\\":\\\"block\\\"}\",\"cooldownMs\":21600000}]"
       },
       "1h": {
         "symbol": "FILUSDT",
@@ -1151,11 +42,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 0.429,
-        "lastPrice": 0.429,
+        "latestPrice": 0.4292,
+        "lastPrice": 0.4292,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596909428,
+        "tickerTimestamp": 1798597211025,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -1163,11 +54,11 @@
         "latestCandle": {
           "timestamp": 1798596000000,
           "open": 0.4297,
-          "high": 0.43,
+          "high": 0.4308,
           "low": 0.4286,
-          "close": 0.429,
-          "volume": 61159.2,
-          "turnover": 26250.91096,
+          "close": 0.4292,
+          "volume": 79853.3,
+          "turnover": 34282.24871,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -1181,9 +72,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:09.103Z",
-        "retrievedAtMs": 1798596909103,
-        "completedAt": "2026-12-30T02:15:09.304Z",
+        "retrievedAt": "2026-12-30T02:20:10.736Z",
+        "retrievedAtMs": 1798597210736,
+        "completedAt": "2026-12-30T02:20:10.907Z",
         "exchangeDataTimestamp": 1798592400000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -2238,21 +1129,21 @@
           {
             "timestamp": 1798596000000,
             "open": 0.4297,
-            "high": 0.43,
+            "high": 0.4308,
             "low": 0.4286,
-            "close": 0.429,
-            "volume": 61159.2,
-            "turnover": 26250.91096,
+            "close": 0.4292,
+            "volume": 79853.3,
+            "turnover": 34282.24871,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 909,
+        "candleAgeSeconds": 1210,
         "freshnessLimitSeconds": 3900,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 909,
+        "marketDataAgeSeconds": 1210,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       },
@@ -2272,11 +1163,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 0.429,
-        "lastPrice": 0.429,
+        "latestPrice": 0.4292,
+        "lastPrice": 0.4292,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596910054,
+        "tickerTimestamp": 1798597211657,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -2286,9 +1177,9 @@
           "open": 0.4304,
           "high": 0.4338,
           "low": 0.4286,
-          "close": 0.429,
-          "volume": 1071660.9,
-          "turnover": 462559.21679,
+          "close": 0.4292,
+          "volume": 1090355,
+          "turnover": 470590.55454,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -2302,9 +1193,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:09.763Z",
-        "retrievedAtMs": 1798596909763,
-        "completedAt": "2026-12-30T02:15:09.934Z",
+        "retrievedAt": "2026-12-30T02:20:11.365Z",
+        "retrievedAtMs": 1798597211365,
+        "completedAt": "2026-12-30T02:20:11.534Z",
         "exchangeDataTimestamp": 1798574400000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -3361,19 +2252,19 @@
             "open": 0.4304,
             "high": 0.4338,
             "low": 0.4286,
-            "close": 0.429,
-            "volume": 1071660.9,
-            "turnover": 462559.21679,
+            "close": 0.4292,
+            "volume": 1090355,
+            "turnover": 470590.55454,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 8109,
+        "candleAgeSeconds": 8411,
         "freshnessLimitSeconds": 14700,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 8109,
+        "marketDataAgeSeconds": 8411,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       },
@@ -3393,11 +2284,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 0.429,
-        "lastPrice": 0.429,
+        "latestPrice": 0.4292,
+        "lastPrice": 0.4292,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596910681,
+        "tickerTimestamp": 1798597212295,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -3407,9 +2298,9 @@
           "open": 0.4304,
           "high": 0.4338,
           "low": 0.4286,
-          "close": 0.429,
-          "volume": 1071660.9,
-          "turnover": 462559.21679,
+          "close": 0.4292,
+          "volume": 1090355,
+          "turnover": 470590.55454,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -3423,9 +2314,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:10.390Z",
-        "retrievedAtMs": 1798596910390,
-        "completedAt": "2026-12-30T02:15:10.562Z",
+        "retrievedAt": "2026-12-30T02:20:11.988Z",
+        "retrievedAtMs": 1798597211988,
+        "completedAt": "2026-12-30T02:20:12.179Z",
         "exchangeDataTimestamp": 1798502400000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -4482,19 +3373,19 @@
             "open": 0.4304,
             "high": 0.4338,
             "low": 0.4286,
-            "close": 0.429,
-            "volume": 1071660.9,
-            "turnover": 462559.21679,
+            "close": 0.4292,
+            "volume": 1090355,
+            "turnover": 470590.55454,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 8110,
+        "candleAgeSeconds": 8412,
         "freshnessLimitSeconds": 86700,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 8110,
+        "marketDataAgeSeconds": 8412,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       }
@@ -4516,11 +3407,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 48209.6,
-        "lastPrice": 48209.6,
+        "latestPrice": 48199.9,
+        "lastPrice": 48199.9,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596911326,
+        "tickerTimestamp": 1798597212910,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -4528,11 +3419,11 @@
         "latestCandle": {
           "timestamp": 1798596900000,
           "open": 48184.4,
-          "high": 48214.4,
+          "high": 48277.4,
           "low": 48179.2,
-          "close": 48209.5,
-          "volume": 5.573,
-          "turnover": 268624.6264,
+          "close": 48208.8,
+          "volume": 158.229,
+          "turnover": 7629579.454,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -4546,9 +3437,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:11.015Z",
-        "retrievedAtMs": 1798596911015,
-        "completedAt": "2026-12-30T02:15:11.200Z",
+        "retrievedAt": "2026-12-30T02:20:12.627Z",
+        "retrievedAtMs": 1798597212627,
+        "completedAt": "2026-12-30T02:20:12.796Z",
         "exchangeDataTimestamp": 1798596000000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -5603,21 +4494,21 @@
           {
             "timestamp": 1798596900000,
             "open": 48184.4,
-            "high": 48214.4,
+            "high": 48277.4,
             "low": 48179.2,
-            "close": 48209.5,
-            "volume": 5.573,
-            "turnover": 268624.6264,
+            "close": 48208.8,
+            "volume": 158.229,
+            "turnover": 7629579.454,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 11,
+        "candleAgeSeconds": 312,
         "freshnessLimitSeconds": 1200,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 11,
+        "marketDataAgeSeconds": 312,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       },
@@ -5637,11 +4528,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 48209.6,
-        "lastPrice": 48209.6,
+        "latestPrice": 48199.9,
+        "lastPrice": 48199.9,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596911948,
+        "tickerTimestamp": 1798597213541,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -5649,11 +4540,11 @@
         "latestCandle": {
           "timestamp": 1798596000000,
           "open": 48156.2,
-          "high": 48214.4,
+          "high": 48277.4,
           "low": 48123.8,
-          "close": 48209.5,
-          "volume": 343.281,
-          "turnover": 16533477.8027,
+          "close": 48201.8,
+          "volume": 497.664,
+          "turnover": 23977685.4166,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -5667,9 +4558,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:11.657Z",
-        "retrievedAtMs": 1798596911657,
-        "completedAt": "2026-12-30T02:15:11.830Z",
+        "retrievedAt": "2026-12-30T02:20:13.245Z",
+        "retrievedAtMs": 1798597213245,
+        "completedAt": "2026-12-30T02:20:13.420Z",
         "exchangeDataTimestamp": 1798592400000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -6724,21 +5615,21 @@
           {
             "timestamp": 1798596000000,
             "open": 48156.2,
-            "high": 48214.4,
+            "high": 48277.4,
             "low": 48123.8,
-            "close": 48209.5,
-            "volume": 343.281,
-            "turnover": 16533477.8027,
+            "close": 48201.8,
+            "volume": 497.664,
+            "turnover": 23977685.4166,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 911,
+        "candleAgeSeconds": 1213,
         "freshnessLimitSeconds": 3900,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 911,
+        "marketDataAgeSeconds": 1213,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       },
@@ -6758,11 +5649,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 48209.6,
-        "lastPrice": 48209.6,
+        "latestPrice": 48199.9,
+        "lastPrice": 48199.9,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596912607,
+        "tickerTimestamp": 1798597214158,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -6772,9 +5663,9 @@
           "open": 48050.3,
           "high": 48324.1,
           "low": 47960.4,
-          "close": 48209.6,
-          "volume": 4077.335,
-          "turnover": 196271046.675,
+          "close": 48199.9,
+          "volume": 4229.739,
+          "turnover": 203619847.2537,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -6788,9 +5679,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:12.319Z",
-        "retrievedAtMs": 1798596912319,
-        "completedAt": "2026-12-30T02:15:12.493Z",
+        "retrievedAt": "2026-12-30T02:20:13.876Z",
+        "retrievedAtMs": 1798597213876,
+        "completedAt": "2026-12-30T02:20:14.046Z",
         "exchangeDataTimestamp": 1798574400000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -7847,19 +6738,19 @@
             "open": 48050.3,
             "high": 48324.1,
             "low": 47960.4,
-            "close": 48209.6,
-            "volume": 4077.335,
-            "turnover": 196271046.675,
+            "close": 48199.9,
+            "volume": 4229.739,
+            "turnover": 203619847.2537,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 8112,
+        "candleAgeSeconds": 8414,
         "freshnessLimitSeconds": 14700,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 8112,
+        "marketDataAgeSeconds": 8414,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       },
@@ -7879,11 +6770,11 @@
           "OKX",
           "BITGET"
         ],
-        "latestPrice": 48209.6,
-        "lastPrice": 48209.6,
+        "latestPrice": 48199.9,
+        "lastPrice": 48199.9,
         "priceSource": "BYBIT",
         "tickerStatus": "success",
-        "tickerTimestamp": 1798596913239,
+        "tickerTimestamp": 1798597214785,
         "tickerTimestampSource": "bybit_server_timestamp",
         "tickerAgeSeconds": -1,
         "tickerFreshnessStatus": "fresh",
@@ -7893,9 +6784,9 @@
           "open": 48050.3,
           "high": 48324.1,
           "low": 47960.4,
-          "close": 48209.6,
-          "volume": 4077.336,
-          "turnover": 196271094.8846,
+          "close": 48199.9,
+          "volume": 4229.739,
+          "turnover": 203619847.2537,
           "confirmed": false
         },
         "lastClosedCandle": {
@@ -7909,9 +6800,9 @@
           "confirmed": true
         },
         "closedCandleCount": 99,
-        "retrievedAt": "2026-12-30T02:15:12.942Z",
-        "retrievedAtMs": 1798596912942,
-        "completedAt": "2026-12-30T02:15:13.117Z",
+        "retrievedAt": "2026-12-30T02:20:14.490Z",
+        "retrievedAtMs": 1798597214490,
+        "completedAt": "2026-12-30T02:20:14.671Z",
         "exchangeDataTimestamp": 1798502400000,
         "analysis": {
           "basis": "僅使用已收線K棒",
@@ -8968,19 +7859,19 @@
             "open": 48050.3,
             "high": 48324.1,
             "low": 47960.4,
-            "close": 48209.6,
-            "volume": 4077.336,
-            "turnover": 196271094.8846,
+            "close": 48199.9,
+            "volume": 4229.739,
+            "turnover": 203619847.2537,
             "confirmed": false
           }
         ],
         "cache": "miss",
         "retrievalAgeSeconds": 0,
-        "candleAgeSeconds": 8113,
+        "candleAgeSeconds": 8414,
         "freshnessLimitSeconds": 86700,
         "apiFetchStatus": "fresh",
         "marketDataStatus": "within_expected_interval",
-        "marketDataAgeSeconds": 8113,
+        "marketDataAgeSeconds": 8414,
         "marketDataTimestampSource": "last_closed_candle_end",
         "marketDataFreshnessMeaning": "僅表示最後收線K棒距離預期收線時間的間隔；不代表交易所行情源延遲已獲驗證。"
       }
